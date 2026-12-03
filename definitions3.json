@@ -40,7 +40,7 @@
 	{"options_left" : [{"option1" : "object"}, {"option2" : "motive"}, {"option3" : "goal"}, {"option4" : "thing"}, {"option5" : "gadget"}],
 	 "options_right" : [{"option1" : "the reason why someone does what they do, especially a hidden one"}, {"option2" : "an aim or target you want to achieve, the net that a ball must go into, a point scored in this way"}, {"option3" : "any item, idea or fact that you do not name exactly, a possession or belonging"}, {"option4" : "a small, clever tool or device"}, {"option5" : "an article or item that can be seen and touched, an aim or purpose, the end you are working towards, disagree or protest"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "bonus"}, {"option2" : "reward"}, {"option3" : "treasure"}, {"option4" : "love"}, {"option5" : "prize"}],
 	 "options_right" : [{"option1" : "a gift or payment given in return for good work or behaviour, money offered for finding someone or something"}, {"option2" : "a store of gold, jewels or other valuable things, a precious possession, value highly and look after carefully"}, {"option3" : "a strong feeling of caring for someone, like something very much, a score of zero in tennis"}, {"option4" : "an award or medal given to a winner, something won in a competition, value very highly, cherish"}, {"option5" : "an extra payment on top of normal pay, an unexpected extra advantage"}],
