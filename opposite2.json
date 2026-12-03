@@ -11,7 +11,7 @@
 	{"options_left" : [{"option1" : "unusual"}, {"option2" : "dull"}, {"option3" : "interesting"}],
 	 "options_right" : [{"option1" : "long"}, {"option2" : "mundane"}, {"option3" : "old"}],
 	 "correct_match" : [{"option3" : "option2"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "challenge"}, {"option2" : "conquer"}, {"option3" : "battle"}],
 	 "options_right" : [{"option1" : "fight"}, {"option2" : "lose"}, {"option3" : "drop"}],
