@@ -45,7 +45,7 @@
 	{"options_left" : [{"option1" : "bonus"}, {"option2" : "reward"}, {"option3" : "treasure"}, {"option4" : "love"}, {"option5" : "prize"}],
 	 "options_right" : [{"option1" : "a gift or payment given in return for good work or behaviour, money offered for finding someone or something"}, {"option2" : "a store of gold, jewels or other valuable things, a precious possession, value highly and look after carefully"}, {"option3" : "a strong feeling of caring for someone, like something very much, a score of zero in tennis"}, {"option4" : "an award or medal given to a winner, something won in a competition, value very highly, cherish"}, {"option5" : "an extra payment on top of normal pay, an unexpected extra advantage"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "fraud"}, {"option2" : "fake"}, {"option3" : "repose"}, {"option4" : "lounge"}, {"option5" : "lie"}],
 	 "options_right" : [{"option1" : "not real or genuine, a copy made to trick people, pretend"}, {"option2" : "a state of rest, sleep or calm, rest or be placed somewhere"}, {"option3" : "a comfortable sitting room, sit or stretch out in a relaxed, lazy way"}, {"option4" : "rest flat or recline on a bed or the ground, an untruth said to deceive someone, be in a particular place"}, {"option5" : "the crime of tricking people to get money, a person who pretends to be someone they are not"}],
