@@ -46,7 +46,7 @@
   {"options_left" : [{"option1" : "deteriorate"}, {"option2" : "undermine"}, {"option3" : "elevate"}],
 	 "options_right" : [{"option1" : "correct"}, {"option2" : "advance"}, {"option3" : "improve"}],
 	 "correct_match" : [{"option1" : "option3"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "direct"}, {"option2" : "honest"}, {"option3" : "genuine"}],
 	 "options_right" : [{"option1" : "ignorant"}, {"option2" : "natural"}, {"option3" : "untruthful"}],
