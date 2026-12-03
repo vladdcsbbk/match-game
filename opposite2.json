@@ -101,7 +101,7 @@
   {"options_left" : [{"option1" : "dismiss"}, {"option2" : "excuse"}, {"option3" : "condemn"}],
 	 "options_right" : [{"option1" : "ridicule"}, {"option2" : "commend"}, {"option3" : "reject"}],
 	 "correct_match" : [{"option3" : "option2"}],
-	 "done" : false
+	 "done" : true
 	}
 
 
