@@ -65,7 +65,7 @@
 	{"options_left" : [{"option1" : "prairie"}, {"option2" : "clear"}, {"option3" : "field"}, {"option4" : "distinct"}, {"option5" : "plain"}],
 	 "options_right" : [{"option1" : "easy to see through, easy to understand, obvious, free from clouds, remove things from a place"}, {"option2" : "an area of open land with grass or crops, a place where a sport is played, an area of study or work, all the people taking part in a race"}, {"option3" : "noticeably different from others, easy to see, hear or recognise"}, {"option4" : "a wide area of flat grassland, simple and without decoration, obvious and easy to understand, ordinary-looking"}, {"option5" : "a huge area of grassland with few trees, especially in North America"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "mine"}, {"option2" : "blast"}, {"option3" : "missile"}, {"option4" : "trench"}, {"option5" : "ditch"}],
 	 "options_right" : [{"option1" : "a powerful explosion, a sudden strong rush of air or sound, blow up with explosives"}, {"option2" : "a weapon that is fired or thrown at a target, such as a rocket"}, {"option3" : "a long, narrow channel dug in the ground, used by soldiers for shelter or for pipes and drains"}, {"option4" : "a channel at the edge of a road or field that drains away water, get rid of something"}, {"option5" : "a deep hole or pit where coal or metal is dug out, a bomb hidden in the ground or sea that explodes when touched, belonging to me"}],
