@@ -80,7 +80,7 @@
 	{"options_left" : [{"option1" : "reserve"}, {"option2" : "modesty"}, {"option3" : "arrange"}, {"option4" : "organise"}, {"option5" : "restraint"}],
 	 "options_right" : [{"option1" : "not boasting about your abilities or achievements, behaving or dressing so as not to attract attention"}, {"option2" : "put things in a neat or particular order, plan or set up an event, adapt music for instruments"}, {"option3" : "plan and prepare an event or activity, put things in order or into a system"}, {"option4" : "calm control over your feelings or actions, something that holds back or limits"}, {"option5" : "shyness or not showing your feelings, book or keep something for later, an extra supply kept until it is needed, a protected area of land for wildlife"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "job"}, {"option2" : "function"}, {"option3" : "ball"}, {"option4" : "social"}, {"option5" : "utility"}],
 	 "options_right" : [{"option1" : "the use or purpose of something, what something is for, a formal event or party, work or operate"}, {"option2" : "a round object used in games, a grand formal party with dancing"}, {"option3" : "to do with people living together in a community, enjoying the company of others, a party or gathering organised by a club"}, {"option4" : "usefulness, a service such as gas, water or electricity supplied to homes"}, {"option5" : "paid work that someone does, a task, a duty or responsibility"}],
