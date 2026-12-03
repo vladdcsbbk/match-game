@@ -31,7 +31,7 @@
   {"options_left" : [{"option1" : "cease"}, {"option2" : "ban"}, {"option3" : "prevent"}],
 	 "options_right" : [{"option1" : "finish"}, {"option2" : "commence"}, {"option3" : "abolish"}],
 	 "correct_match" : [{"option1" : "option2"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "reserved"}, {"option2" : "slow"}, {"option3" : "serene"}],
 	 "options_right" : [{"option1" : "busy"}, {"option2" : "frenzied"}, {"option3" : "troublesome"}],
