@@ -35,7 +35,7 @@
 	{"options_left" : [{"option1" : "lock"}, {"option2" : "adjoining"}, {"option3" : "close"}, {"option4" : "seal"}, {"option5" : "neighbouring"}],
 	 "options_right" : [{"option1" : "next to and connected with something, sharing a wall or boundary"}, {"option2" : "near in distance or time, next to, shut a door or lid, fasten securely, end something, very friendly"}, {"option3" : "fasten tightly shut so nothing can get in or out, a large animal with flippers that lives along cold coasts, an official stamp"}, {"option4" : "situated next to or very near, in the surrounding area"}, {"option5" : "a device that keeps a door or box fastened shut, a section of canal with gates for raising boats, a strand of hair"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "object"}, {"option2" : "motive"}, {"option3" : "goal"}, {"option4" : "thing"}, {"option5" : "gadget"}],
 	 "options_right" : [{"option1" : "the reason why someone does what they do, especially a hidden one"}, {"option2" : "an aim or target you want to achieve, the net that a ball must go into, a point scored in this way"}, {"option3" : "any item, idea or fact that you do not name exactly, a possession or belonging"}, {"option4" : "a small, clever tool or device"}, {"option5" : "an article or item that can be seen and touched, an aim or purpose, the end you are working towards, disagree or protest"}],
