@@ -30,7 +30,7 @@
 	{"options_left" : [{"option1" : "wrong"}, {"option2" : "mistake"}, {"option3" : "puzzle"}, {"option4" : "baffle"}, {"option5" : "slip"}],
 	 "options_right" : [{"option1" : "an error or fault, something done incorrectly, confuse or muddle up one person or thing with another"}, {"option2" : "a game or problem that tests your thinking, something hard to understand, confuse someone and make them think hard"}, {"option3" : "confuse someone completely so they cannot understand, a screen that controls the flow of sound or air"}, {"option4" : "slide by accident and lose your balance, a small error, move quietly and quickly, a small piece of paper"}, {"option5" : "not correct or true, unfair or morally bad, not suitable, not working properly"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "lock"}, {"option2" : "adjoining"}, {"option3" : "close"}, {"option4" : "seal"}, {"option5" : "neighbouring"}],
 	 "options_right" : [{"option1" : "next to and connected with something, sharing a wall or boundary"}, {"option2" : "near in distance or time, next to, shut a door or lid, fasten securely, end something, very friendly"}, {"option3" : "fasten tightly shut so nothing can get in or out, a large animal with flippers that lives along cold coasts, an official stamp"}, {"option4" : "situated next to or very near, in the surrounding area"}, {"option5" : "a device that keeps a door or box fastened shut, a section of canal with gates for raising boats, a strand of hair"}],
