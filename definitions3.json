@@ -70,7 +70,7 @@
 	{"options_left" : [{"option1" : "mine"}, {"option2" : "blast"}, {"option3" : "missile"}, {"option4" : "trench"}, {"option5" : "ditch"}],
 	 "options_right" : [{"option1" : "a powerful explosion, a sudden strong rush of air or sound, blow up with explosives"}, {"option2" : "a weapon that is fired or thrown at a target, such as a rocket"}, {"option3" : "a long, narrow channel dug in the ground, used by soldiers for shelter or for pipes and drains"}, {"option4" : "a channel at the edge of a road or field that drains away water, get rid of something"}, {"option5" : "a deep hole or pit where coal or metal is dug out, a bomb hidden in the ground or sea that explodes when touched, belonging to me"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "lesson"}, {"option2" : "pact"}, {"option3" : "fall"}, {"option4" : "arrangement"}, {"option5" : "contract"}],
 	 "options_right" : [{"option1" : "a formal agreement between people or countries"}, {"option2" : "drop or move downward, trip, slip, become lower in size, amount, value, or strength"}, {"option3" : "a plan or agreement about how something will be done, the way things are placed or ordered, a piece of music adapted for instruments"}, {"option4" : "a written agreement or deal that can be enforced by law, shrink or become smaller, catch an illness"}, {"option5" : "a period of teaching, something you learn from experience, a warning or example"}],
