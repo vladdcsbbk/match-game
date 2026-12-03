@@ -55,7 +55,7 @@
 	{"options_left" : [{"option1" : "blow"}, {"option2" : "wind"}, {"option3" : "twist"}, {"option4" : "spiral"}, {"option5" : "gust"}],
 	 "options_right" : [{"option1" : "moving air, such as a breeze or gale, coil or reel something round and round, follow a bending course"}, {"option2" : "turn something round or bend it out of shape, an unexpected change in a story, a sharp turn"}, {"option3" : "a curve that goes round and round a central point, getting further away or closer, increase or decrease faster and faster"}, {"option4" : "a sudden strong rush of air"}, {"option5" : "move air out through your mouth, be moved by moving air, a hard hit, a sudden shock or disappointment"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "nod"}, {"option2" : "braid"}, {"option3" : "string"}, {"option4" : "bow"}, {"option5" : "stoop"}],
 	 "options_right" : [{"option1" : "a length of hair or threads twisted together, a plait, a decorative band of woven threads"}, {"option2" : "thin cord used for tying things, a row of things, a tight wire on a guitar or violin"}, {"option3" : "bend forward to show respect, like a curtsey, a ribbon tied in a knot with loops, a weapon that shoots arrows, the front of a ship"}, {"option4" : "bend your body forward and down, stand with your shoulders bent forward, lower yourself to do something wrong"}, {"option5" : "move your head down and up to say yes or to greet someone, fall asleep for a short time"}],
