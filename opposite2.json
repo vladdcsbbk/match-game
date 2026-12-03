@@ -81,7 +81,7 @@
   {"options_left" : [{"option1" : "tropical"}, {"option2" : "deserted"}, {"option3" : "humid"}],
 	 "options_right" : [{"option1" : "barren"}, {"option2" : "impoverished"}, {"option3" : "arid"}],
 	 "correct_match" : [{"option3" : "option3"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "muffle"}, {"option2" : "restrain"}, {"option3" : "restrict"}],
 	 "options_right" : [{"option1" : "amplify"}, {"option2" : "elaborate"}, {"option3" : "summarise"}],
