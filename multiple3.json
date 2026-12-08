@@ -66,7 +66,7 @@
 	{"options_left" : [{"option1" : "(grassland flatland) (simple obvious)"}],
 	 "options_right" : [{"option1" : "prairie"}, {"option2" : "clear"}, {"option3" : "field"}, {"option4" : "distinct"}, {"option5" : "plain"}],
 	 "correct_match" : [{"option1" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "(pit quarry) (bomb explosive)"}],
 	 "options_right" : [{"option1" : "mine"}, {"option2" : "blast"}, {"option3" : "missile"}, {"option4" : "trench"}, {"option5" : "ditch"}],
