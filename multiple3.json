@@ -26,7 +26,7 @@
   {"options_left" : [{"option1" : "(take guide) (first main)"}],
 	 "options_right" : [{"option1" : "command"}, {"option2" : "head"}, {"option3" : "lead"}, {"option4" : "chief"}, {"option5" : "direct"}],
 	 "correct_match" : [{"option1" : "option3"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(error fault) (muddle confuse)"}],
 	 "options_right" : [{"option1" : "wrong"}, {"option2" : "mistake"}, {"option3" : "puzzle"}, {"option4" : "baffle"}, {"option5" : "slip"}],
