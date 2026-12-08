@@ -6,7 +6,7 @@
 	{"options_left" : [{"option1" : "(dry clear) (nice lovely)"}],
 	 "options_right" : [{"option1" : "bright"}, {"option2" : "good"}, {"option3" : "great"}, {"option4" : "fine"}, {"option5" : "sunny"}],
 	 "correct_match" : [{"option1" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "(turn revolve) (bun bread)"}],
 	 "options_right" : [{"option1" : "snack"}, {"option2" : "spin"}, {"option3" : "circle"}, {"option4" : "roll"}, {"option5" : "rotate"}],
