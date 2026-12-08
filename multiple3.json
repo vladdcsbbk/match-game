@@ -91,7 +91,7 @@
 	{"options_left" : [{"option1" : "(reason basis) (earth land)"}],
 	 "options_right" : [{"option1" : "soil"}, {"option2" : "ground"}, {"option3" : "principle"}, {"option4" : "theory"}, {"option5" : "field"}],
 	 "correct_match" : [{"option1" : "option2"}],
-	 "done" : false
+	 "done" : true
 	}
 ]
 }
