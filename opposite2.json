@@ -56,7 +56,7 @@
   {"options_left" : [{"option1" : "modest"}, {"option2" : "wealthy"}, {"option3" : "golden"}],
 	 "options_right" : [{"option1" : "pitiful"}, {"option2" : "sad"}, {"option3" : "needy"}],
 	 "correct_match" : [{"option2" : "option3"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "rich"}, {"option2" : "plentiful"}, {"option3" : "sufficient"}],
 	 "options_right" : [{"option1" : "ample"}, {"option2" : "feeble"}, {"option3" : "scarce"}],
