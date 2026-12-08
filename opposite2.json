@@ -41,7 +41,7 @@
   {"options_left" : [{"option1" : "claim"}, {"option2" : "accuse"}, {"option3" : "quarrel"}],
 	 "options_right" : [{"option1" : "decide"}, {"option2" : "fight"}, {"option3" : "defend"}],
 	 "correct_match" : [{"option2" : "option3"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "deteriorate"}, {"option2" : "undermine"}, {"option3" : "elevate"}],
 	 "options_right" : [{"option1" : "correct"}, {"option2" : "advance"}, {"option3" : "improve"}],
