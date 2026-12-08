@@ -31,7 +31,7 @@
 	{"options_left" : [{"option1" : "(error fault) (muddle confuse)"}],
 	 "options_right" : [{"option1" : "wrong"}, {"option2" : "mistake"}, {"option3" : "puzzle"}, {"option4" : "baffle"}, {"option5" : "slip"}],
 	 "correct_match" : [{"option1" : "option2"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(near adjacent) (shut secure)"}],
 	 "options_right" : [{"option1" : "lock"}, {"option2" : "adjoining"}, {"option3" : "close"}, {"option4" : "seal"}, {"option5" : "neighbouring"}],
