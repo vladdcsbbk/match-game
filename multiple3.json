@@ -76,7 +76,7 @@
 	{"options_left" : [{"option1" : "(agreement deal) (shrink reduce)"}],
 	 "options_right" : [{"option1" : "lesson"}, {"option2" : "pact"}, {"option3" : "fall"}, {"option4" : "arrangement"}, {"option5" : "contract"}],
 	 "correct_match" : [{"option1" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(shyness timidity) (book engage)"}],
 	 "options_right" : [{"option1" : "reserve"}, {"option2" : "modesty"}, {"option3" : "arrange"}, {"option4" : "organise"}, {"option5" : "restraint"}],
