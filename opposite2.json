@@ -36,7 +36,7 @@
   {"options_left" : [{"option1" : "reserved"}, {"option2" : "slow"}, {"option3" : "serene"}],
 	 "options_right" : [{"option1" : "busy"}, {"option2" : "frenzied"}, {"option3" : "troublesome"}],
 	 "correct_match" : [{"option3" : "option2"}],
-	 "done" : false
+	 "done" : true
   },
   {"options_left" : [{"option1" : "claim"}, {"option2" : "accuse"}, {"option3" : "quarrel"}],
 	 "options_right" : [{"option1" : "decide"}, {"option2" : "fight"}, {"option3" : "defend"}],
