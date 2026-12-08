@@ -51,7 +51,7 @@
  	{"options_left" : [{"option1" : "(rest recline) (untruth deception)"}],
 	 "options_right" : [{"option1" : "fraud"}, {"option2" : "fake"}, {"option3" : "repose"}, {"option4" : "lounge"}, {"option5" : "lie"}],
 	 "correct_match" : [{"option1" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(breeze gale) (coil reel)"}],
 	 "options_right" : [{"option1" : "blow"}, {"option2" : "wind"}, {"option3" : "twist"}, {"option4" : "spiral"}, {"option5" : "gust"}],
