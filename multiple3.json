@@ -11,7 +11,7 @@
   {"options_left" : [{"option1" : "(turn revolve) (bun bread)"}],
 	 "options_right" : [{"option1" : "snack"}, {"option2" : "spin"}, {"option3" : "circle"}, {"option4" : "roll"}, {"option5" : "rotate"}],
 	 "correct_match" : [{"option1" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "(pink blush) (soared ascended)"}],
 	 "options_right" : [{"option1" : "red"}, {"option2" : "lifted"}, {"option3" : "rose"}, {"option4" : "bloom"}, {"option5" : "floated"}],
