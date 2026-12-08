@@ -16,7 +16,7 @@
   {"options_left" : [{"option1" : "(pink blush) (soared ascended)"}],
 	 "options_right" : [{"option1" : "red"}, {"option2" : "lifted"}, {"option3" : "rose"}, {"option4" : "bloom"}, {"option5" : "floated"}],
 	 "correct_match" : [{"option1" : "option3"}],
-	 "done" : false
+	 "done" : true
 	},
   {"options_left" : [{"option1" : "(firm solid) (difficult awkward)"}],
 	 "options_right" : [{"option1" : "rigid"}, {"option2" : "complex"}, {"option3" : "stiff"}, {"option4" : "troublesome"}, {"option5" : "hard"}],
