@@ -41,7 +41,7 @@
 	{"options_left" : [{"option1" : "(article item) (aim end)"}],
 	 "options_right" : [{"option1" : "object"}, {"option2" : "motive"}, {"option3" : "goal"}, {"option4" : "thing"}, {"option5" : "gadget"}],
 	 "correct_match" : [{"option1" : "option1"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(award medal) (value cherish)"}],
 	 "options_right" : [{"option1" : "bonus"}, {"option2" : "reward"}, {"option3" : "treasure"}, {"option4" : "love"}, {"option5" : "prize"}],
