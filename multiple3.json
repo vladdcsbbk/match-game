@@ -81,7 +81,7 @@
 	{"options_left" : [{"option1" : "(shyness timidity) (book engage)"}],
 	 "options_right" : [{"option1" : "reserve"}, {"option2" : "modesty"}, {"option3" : "arrange"}, {"option4" : "organise"}, {"option5" : "restraint"}],
 	 "correct_match" : [{"option1" : "option1"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(use purpose) (event party)"}],
 	 "options_right" : [{"option1" : "job"}, {"option2" : "function"}, {"option3" : "ball"}, {"option4" : "social"}, {"option5" : "utility"}],
