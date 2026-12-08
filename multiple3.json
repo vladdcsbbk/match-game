@@ -61,7 +61,7 @@
 	{"options_left" : [{"option1" : "(bend curtsey) (ribbon knot)"}],
 	 "options_right" : [{"option1" : "nod"}, {"option2" : "braid"}, {"option3" : "string"}, {"option4" : "bow"}, {"option5" : "stoop"}],
 	 "correct_match" : [{"option1" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "(grassland flatland) (simple obvious)"}],
 	 "options_right" : [{"option1" : "prairie"}, {"option2" : "clear"}, {"option3" : "field"}, {"option4" : "distinct"}, {"option5" : "plain"}],
