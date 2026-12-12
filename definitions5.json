@@ -1,0 +1,81 @@
+{
+"game_name": "Definitions 5",
+"instructions": "Connect each word on the left to its definition on the right",
+"questions": [
+	{"options_left" : [{"option1" : "easel"}, {"option2" : "artist"}, {"option3" : "brush"}, {"option4" : "catapult"}, {"option5" : "wall"}, {"option6" : "sculptor"}],
+	 "options_right" : [{"option1" : "a person who paints or draws pictures, someone who is very skilled at something"}, {"option2" : "a tool with bristles on a handle, used for painting, cleaning or tidying hair, touch lightly"}, {"option3" : "a forked stick with a stretchy band for shooting small stones, launch something with great force"}, {"option4" : "an upright structure of bricks or blocks that surrounds an area or forms a side of a room"}, {"option5" : "a person who makes statues and other figures by carving stone or wood or shaping clay"}, {"option6" : "a wooden stand that holds a picture upright while it is being painted"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "trailer"}, {"option2" : "plough"}, {"option3" : "farmer"}, {"option4" : "fish"}, {"option5" : "soldier"}, {"option6" : "cannon"}],
+	 "options_right" : [{"option1" : "a heavy tool with blades, pulled across a field to turn over the soil before planting"}, {"option2" : "a person who grows crops or keeps animals for a living"}, {"option3" : "an animal with fins and gills that lives in water, try to catch these animals with a rod or net"}, {"option4" : "a member of an army who is trained to fight for their country"}, {"option5" : "a large heavy gun, often on wheels, that fires metal balls or shells"}, {"option6" : "a cart pulled behind a car or lorry, short clips shown to advertise a new film"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "wheat"}, {"option2" : "roll"}, {"option3" : "knead"}, {"option4" : "churn"}, {"option5" : "dish"}, {"option6" : "cheese"}],
+	 "options_right" : [{"option1" : "turn over and over or revolve while moving along, a small round bun of bread, an official list of names, a long deep rumbling sound"}, {"option2" : "press, fold and squeeze dough with your hands to make it smooth and stretchy"}, {"option3" : "shake or stir cream hard until it turns into butter, a container for doing this, swirl violently"}, {"option4" : "a shallow bowl or plate for cooking or serving food, food cooked in a particular way"}, {"option5" : "a solid food made from milk that has been thickened, pressed and left to ripen"}, {"option6" : "a tall cereal crop whose grains are ground to make flour"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "chaos"}, {"option2" : "storm"}, {"option3" : "wind"}, {"option4" : "wet"}, {"option5" : "cold"}, {"option6" : "rain"}],
+	 "options_right" : [{"option1" : "a spell of violent weather, often with thunder and lightning, an angry outburst, rush off angrily"}, {"option2" : "moving air, such as a breeze or gale, coil or reel something round and round, follow a bending course"}, {"option3" : "covered with or soaked in water or another liquid, not yet dry, used about paint or ink"}, {"option4" : "having a low temperature, unkind and unwelcoming, a common illness that causes a runny or blocked nose and a sore throat"}, {"option5" : "drops of water that fall from clouds, fall from the sky in drops, come down in large amounts"}, {"option6" : "complete confusion and disorder, with nothing organised or under control"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "wheel"}, {"option2" : "engine"}, {"option3" : "oil"}, {"option4" : "axle"}, {"option5" : "horse"}, {"option6" : "gilded"}],
+	 "options_right" : [{"option1" : "a machine that burns fuel to make a vehicle move, a railway vehicle that pulls a train"}, {"option2" : "a thick slippery liquid used as fuel or to help machines run smoothly, a liquid used in cooking"}, {"option3" : "a strong rod across the underside of a car or cart, with a tyre turning at each end"}, {"option4" : "a large strong animal with hooves and a mane, used for riding or pulling carts"}, {"option5" : "covered with a thin layer of gold or gold-coloured paint"}, {"option6" : "a round frame or disc that turns to make a vehicle move along, push a bicycle or trolley along"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "hospital"}, {"option2" : "medicine"}, {"option3" : "nurse"}, {"option4" : "client"}, {"option5" : "contract"}, {"option6" : "law"}],
+	 "options_right" : [{"option1" : "a substance such as tablets or syrup taken to treat an illness, the science of curing disease"}, {"option2" : "a person trained to look after people who are ill or injured, look after someone until they recover"}, {"option3" : "a person who pays an expert such as an accountant or architect for help or advice, a customer"}, {"option4" : "a written agreement or deal that the people who sign it must keep, shrink or become smaller, catch an illness"}, {"option5" : "the system of rules that everyone in a country must obey, the study or job of using these rules"}, {"option6" : "a building where people who are ill or injured are treated and looked after"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "equal"}, {"option2" : "calm"}, {"option3" : "odd"}, {"option4" : "cruel"}, {"option5" : "smooth"}, {"option6" : "tough"}],
+	 "options_right" : [{"option1" : "peaceful and relaxed, not worried or excited, without strong wind or big waves, make someone less upset or excited"}, {"option2" : "strange or unusual, not able to be divided exactly by two, such as 3, 5 or 7"}, {"option3" : "deliberately causing pain or suffering to people or animals, harsh and without pity"}, {"option4" : "having a flat surface without lumps, bumps or holes, moving gently without jolts, without problems"}, {"option5" : "strong and not easily broken or worn out, hard to cut or chew, difficult, strict and firm"}, {"option6" : "the same in size, amount, number or value, having the same rights and chances as others"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "friendly"}, {"option2" : "spiteful"}, {"option3" : "gracious"}, {"option4" : "remote"}, {"option5" : "cold"}, {"option6" : "disagreeable"}],
+	 "options_right" : [{"option1" : "wanting to hurt or upset someone on purpose, mean and nasty"}, {"option2" : "polite, kind and generous to others, elegant and comfortable, used about a home or way of life"}, {"option3" : "far away from towns and other people, a device for working a television from a distance"}, {"option4" : "having a low temperature, unkind and unwelcoming, a common illness that causes a runny or blocked nose and a sore throat"}, {"option5" : "unpleasant, bad-tempered and hard to get on with"}, {"option6" : "kind, pleasant and easy to talk to, played just for fun, used about a match"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "sow"}, {"option2" : "boar"}, {"option3" : "pig"}, {"option4" : "colt"}, {"option5" : "gelding"}, {"option6" : "mare"}],
+	 "options_right" : [{"option1" : "an adult male of the farm animal kept for pork and bacon, a wild hairy animal of this kind with tusks"}, {"option2" : "a farm animal with a flat snout and a curly tail, kept for pork and bacon, a greedy or messy person"}, {"option3" : "a young male horse, usually under four years old"}, {"option4" : "a male horse that has been neutered, so that it cannot father young"}, {"option5" : "an adult female horse or donkey"}, {"option6" : "an adult female of the farm animal kept for pork and bacon, plant seeds in the ground"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "cloth"}, {"option2" : "chalk"}, {"option3" : "spool"}, {"option4" : "nail"}, {"option5" : "timber"}, {"option6" : "oak"}],
+	 "options_right" : [{"option1" : "a soft white rock, a stick of this used for writing on a blackboard or marking fabric"}, {"option2" : "a small cylinder that thread, tape or film is wound around"}, {"option3" : "a thin pointed piece of metal hammered in to join things, the hard covering at the tip of a finger or toe"}, {"option4" : "wood that has been cut and prepared for building or making things"}, {"option5" : "a large tree with very hard wood that grows acorns, the wood from this tree"}, {"option6" : "material made by weaving or knitting threads of wool, cotton or silk, a piece of this for wiping"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "item"}, {"option2" : "conflict"}, {"option3" : "perceive"}, {"option4" : "admit"}, {"option5" : "concur"}, {"option6" : "nod"}],
+	 "options_right" : [{"option1" : "a serious argument, fight or war, clash or be very different from each other"}, {"option2" : "notice something by seeing, hearing or feeling it, understand something in a particular way"}, {"option3" : "accept that something is true, often unwillingly, confess to doing something wrong, let someone in"}, {"option4" : "have the same opinion as someone else, happen at the same time"}, {"option5" : "move your head down and up to say yes or to greet someone, fall asleep for a short time"}, {"option6" : "a single thing, especially one in a list or collection, a piece of news"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "filling"}, {"option2" : "dissatisfied"}, {"option3" : "smug"}, {"option4" : "topple"}, {"option5" : "ordered"}, {"option6" : "unworried"}],
+	 "options_right" : [{"option1" : "not pleased because something is not as good as you wanted or expected"}, {"option2" : "too pleased with yourself and your own cleverness or luck"}, {"option3" : "wobble and fall over, make something fall over, remove a leader from power"}, {"option4" : "neatly arranged or well organised, told to do something by someone in charge"}, {"option5" : "relaxed and calm, not anxious or troubled about anything"}, {"option6" : "food put inside a sandwich, pie or cake, the material a dentist puts into a hole in a tooth"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "decorative"}, {"option2" : "golden"}, {"option3" : "beautiful"}, {"option4" : "minimalist"}, {"option5" : "shabby"}, {"option6" : "meagre"}],
+	 "options_right" : [{"option1" : "made of or coloured like the precious yellow metal, shining and yellow, very special or successful, a happy time of great success"}, {"option2" : "very pleasing to look at, listen to or think about, lovely"}, {"option3" : "very plain and simple, using as few things, colours or patterns as possible"}, {"option4" : "worn out and faded from a lot of use, dressed in old worn clothes, mean or unfair"}, {"option5" : "too small in amount or poor in quality to be enough"}, {"option6" : "making something look more attractive, used as an ornament rather than for a practical purpose"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "thumb"}, {"option2" : "paw"}, {"option3" : "talon"}, {"option4" : "breathe"}, {"option5" : "snout"}, {"option6" : "head"}],
+	 "options_right" : [{"option1" : "the foot of an animal such as a cat or dog, with claws and soft pads"}, {"option2" : "a sharp hooked claw on the foot of a bird of prey, such as an eagle"}, {"option3" : "take air into your lungs and let it out again"}, {"option4" : "the long nose and mouth that stick out from the face of an animal such as a pig"}, {"option5" : "the top part of the body, the person in charge of a school or group, the front or top of something, go towards a place"}, {"option6" : "the short thick finger at the side of your hand, turn the pages of a book quickly"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	},
+	{"options_left" : [{"option1" : "mould"}, {"option2" : "fling"}, {"option3" : "play"}, {"option4" : "fasten"}, {"option5" : "hold"}, {"option6" : "seize"}],
+	 "options_right" : [{"option1" : "throw something hard and carelessly, move your arms or body suddenly, a short time of fun"}, {"option2" : "take part in a game or have fun, make music on an instrument, a story acted out on a stage"}, {"option3" : "close, fix or join something firmly so that it stays in place, such as a button or seat belt"}, {"option4" : "have something in your hands or arms, keep something in one position, have room for an amount"}, {"option5" : "grab something suddenly and roughly, take control of a place by force, use a chance eagerly"}, {"option6" : "a hollow container used to shape something poured into it, a furry growth on old food, shape something"}],
+	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
+	 "done" : false
+	}
+    ]
+}
