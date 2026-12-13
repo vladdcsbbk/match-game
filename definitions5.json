@@ -75,7 +75,7 @@
 	{"options_left" : [{"option1" : "mould"}, {"option2" : "fling"}, {"option3" : "play"}, {"option4" : "fasten"}, {"option5" : "hold"}, {"option6" : "seize"}],
 	 "options_right" : [{"option1" : "throw something hard and carelessly, move your arms or body suddenly, a short time of fun"}, {"option2" : "take part in a game or have fun, make music on an instrument, a story acted out on a stage"}, {"option3" : "close, fix or join something firmly so that it stays in place, such as a button or seat belt"}, {"option4" : "have something in your hands or arms, keep something in one position, have room for an amount"}, {"option5" : "grab something suddenly and roughly, take control of a place by force, use a chance eagerly"}, {"option6" : "a hollow container used to shape something poured into it, a furry growth on old food, shape something"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	}
     ]
 }
