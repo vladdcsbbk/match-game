@@ -10,7 +10,7 @@
 	{"options_left" : [{"option1" : "skirt"}, {"option2" : "shirt"}, {"option3" : "shorts"}, {"option4" : "trousers"}, {"option5" : "jacket"}],
 	 "options_right" : [{"option1" : "a piece of clothing for the upper half of the body, with sleeves, a collar and usually buttons down the front"}, {"option2" : "a piece of clothing for the lower half of the body, with two legs that end at or above the knees"}, {"option3" : "a piece of clothing for the lower half of the body, with two legs that reach down to the ankles"}, {"option4" : "a coat that reaches to the waist or hips, worn on the upper half of the body over other clothes, the skin of a baked potato"}, {"option5" : "a piece of clothing for the lower half of the body that hangs from the waist and is not divided into legs, go round the edge of something"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "sock"}, {"option2" : "boot"}, {"option3" : "clog"}, {"option4" : "stocking"}, {"option5" : "sandal"}],
 	 "options_right" : [{"option1" : "a strong shoe that covers the foot, the ankle and often part of the leg, the space at the back of a car for luggage, kick hard"}, {"option2" : "a heavy shoe with a thick wooden sole, block a pipe or drain so that nothing can flow through"}, {"option3" : "a thin close-fitting covering for the foot and leg up to the knee or thigh, worn under shoes, a bag hung up at Christmas for presents"}, {"option4" : "a light open shoe with straps that hold the sole onto your foot, worn in warm weather"}, {"option5" : "a soft knitted covering for your foot and ankle, worn inside a shoe"}],
