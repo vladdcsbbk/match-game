@@ -20,7 +20,7 @@
 	{"options_left" : [{"option1" : "soothe"}, {"option2" : "stifle"}, {"option3" : "placate"}, {"option4" : "calm"}, {"option5" : "suppress"}],
 	 "options_right" : [{"option1" : "hold back a yawn, laugh or cry, stop something from developing, make it hard for someone to breathe"}, {"option2" : "stop someone being angry or upset by doing or saying something that pleases them"}, {"option3" : "peaceful and relaxed, not worried or excited, without strong wind or big waves, make someone less upset or excited"}, {"option4" : "hide a feeling instead of showing it, use force to put an end to something such as a rebellion, keep information secret"}, {"option5" : "gently make someone feel less upset, worried or angry, make pain or an ache less severe"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "kennel"}, {"option2" : "sty"}, {"option3" : "sett"}, {"option4" : "burrow"}, {"option5" : "stable"}],
 	 "options_right" : [{"option1" : "a pen or small shed on a farm where pigs are kept, a very dirty or untidy room or house"}, {"option2" : "the underground home of a family of wild badgers, made of tunnels and rooms that they dig themselves"}, {"option3" : "a hole or tunnel that a wild animal such as a rabbit digs in the ground to live in, dig a hole or tunnel"}, {"option4" : "a building where horses are kept and fed, firmly fixed and not likely to wobble, fall or change"}, {"option5" : "a small hut built for a dog to sleep in, a place where dogs are looked after while their owners are away"}],
