@@ -55,7 +55,7 @@
 	{"options_left" : [{"option1" : "item"}, {"option2" : "conflict"}, {"option3" : "perceive"}, {"option4" : "admit"}, {"option5" : "concur"}, {"option6" : "nod"}],
 	 "options_right" : [{"option1" : "a serious argument, fight or war, clash or be very different from each other"}, {"option2" : "notice something by seeing, hearing or feeling it, understand something in a particular way"}, {"option3" : "accept that something is true, often unwillingly, confess to doing something wrong, let someone in"}, {"option4" : "have the same opinion as someone else, happen at the same time"}, {"option5" : "move your head down and up to say yes or to greet someone, fall asleep for a short time"}, {"option6" : "a single thing, especially one in a list or collection, a piece of news"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "filling"}, {"option2" : "dissatisfied"}, {"option3" : "smug"}, {"option4" : "topple"}, {"option5" : "ordered"}, {"option6" : "unworried"}],
 	 "options_right" : [{"option1" : "not pleased because something is not as good as you wanted or expected"}, {"option2" : "too pleased with yourself and your own cleverness or luck"}, {"option3" : "wobble and fall over, make something fall over, remove a leader from power"}, {"option4" : "neatly arranged or well organised, told to do something by someone in charge"}, {"option5" : "relaxed and calm, not anxious or troubled about anything"}, {"option6" : "food put inside a sandwich, pie or cake, the material a dentist puts into a hole in a tooth"}],
