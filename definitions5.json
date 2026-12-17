@@ -5,7 +5,7 @@
 	{"options_left" : [{"option1" : "easel"}, {"option2" : "artist"}, {"option3" : "brush"}, {"option4" : "catapult"}, {"option5" : "wall"}, {"option6" : "sculptor"}],
 	 "options_right" : [{"option1" : "a person who paints or draws pictures, someone who is very skilled at something"}, {"option2" : "a tool with bristles on a handle, used for painting, cleaning or tidying hair, touch lightly"}, {"option3" : "a forked stick with a stretchy band for shooting small stones, launch something with great force"}, {"option4" : "an upright structure of bricks or blocks that surrounds an area or forms a side of a room"}, {"option5" : "a person who makes statues and other figures by carving stone or wood or shaping clay"}, {"option6" : "a wooden stand that holds a picture upright while it is being painted"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "trailer"}, {"option2" : "plough"}, {"option3" : "farmer"}, {"option4" : "fish"}, {"option5" : "soldier"}, {"option6" : "cannon"}],
 	 "options_right" : [{"option1" : "a heavy tool with blades, pulled across a field to turn over the soil before planting"}, {"option2" : "a person who grows crops or keeps animals for a living"}, {"option3" : "an animal with fins and gills that lives in water, try to catch these animals with a rod or net"}, {"option4" : "a member of an army who is trained to fight for their country"}, {"option5" : "a large heavy gun, often on wheels, that fires metal balls or shells"}, {"option6" : "a cart pulled behind a car or lorry, short clips shown to advertise a new film"}],
