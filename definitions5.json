@@ -65,7 +65,7 @@
 	{"options_left" : [{"option1" : "decorative"}, {"option2" : "golden"}, {"option3" : "beautiful"}, {"option4" : "minimalist"}, {"option5" : "shabby"}, {"option6" : "meagre"}],
 	 "options_right" : [{"option1" : "made of or coloured like the precious yellow metal, shining and yellow, very special or successful, a happy time of great success"}, {"option2" : "very pleasing to look at, listen to or think about, lovely"}, {"option3" : "very plain and simple, using as few things, colours or patterns as possible"}, {"option4" : "worn out and faded from a lot of use, dressed in old worn clothes, mean or unfair"}, {"option5" : "too small in amount or poor in quality to be enough"}, {"option6" : "making something look more attractive, used as an ornament rather than for a practical purpose"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "thumb"}, {"option2" : "paw"}, {"option3" : "talon"}, {"option4" : "breathe"}, {"option5" : "snout"}, {"option6" : "head"}],
 	 "options_right" : [{"option1" : "the foot of an animal such as a cat or dog, with claws and soft pads"}, {"option2" : "a sharp hooked claw on the foot of a bird of prey, such as an eagle"}, {"option3" : "take air into your lungs and let it out again"}, {"option4" : "the long nose and mouth that stick out from the face of an animal such as a pig"}, {"option5" : "the top part of the body, the person in charge of a school or group, the front or top of something, go towards a place"}, {"option6" : "the short thick finger at the side of your hand, turn the pages of a book quickly"}],
