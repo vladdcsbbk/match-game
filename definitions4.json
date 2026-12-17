@@ -35,7 +35,7 @@
 	{"options_left" : [{"option1" : "hesitant"}, {"option2" : "careful"}, {"option3" : "wary"}, {"option4" : "tentative"}, {"option5" : "prudent"}],
 	 "options_right" : [{"option1" : "making sure you avoid danger, mistakes or damage by paying close attention, done thoroughly"}, {"option2" : "watchful because you think there may be danger or trouble, cautious and not trusting"}, {"option3" : "not definite yet and may be changed later, such as a plan, done slowly and without confidence"}, {"option4" : "sensible and wise, thinking ahead to avoid risks and problems in the future, such as by saving money"}, {"option5" : "slow to speak or act because you feel unsure, nervous or unwilling, pausing before you do something"}],
 	 "correct_match" : [{"option1" : "option5"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "successful"}, {"option2" : "ambitious"}, {"option3" : "rich"}, {"option4" : "aspiring"}, {"option5" : "hopeful"}],
 	 "options_right" : [{"option1" : "having a strong wish to achieve great things and determined to work hard for them, needing a lot of effort, used about a plan"}, {"option2" : "having a lot of money or possessions, full of good things, heavy with butter, cream or sugar, deep and strong in colour or sound"}, {"option3" : "wanting and working to become a particular thing in the future, such as a writer, an actor or an athlete"}, {"option4" : "feeling positive that something you want will happen, likely to turn out well, a person who wants to win or be chosen"}, {"option5" : "having achieved what you aimed for or wanted, having done well and become famous or popular"}],
