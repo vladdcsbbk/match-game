@@ -50,7 +50,7 @@
 	{"options_left" : [{"option1" : "cloth"}, {"option2" : "chalk"}, {"option3" : "spool"}, {"option4" : "nail"}, {"option5" : "timber"}, {"option6" : "oak"}],
 	 "options_right" : [{"option1" : "a soft white rock, a stick of this used for writing on a blackboard or marking fabric"}, {"option2" : "a small cylinder that thread, tape or film is wound around"}, {"option3" : "a thin pointed piece of metal hammered in to join things, the hard covering at the tip of a finger or toe"}, {"option4" : "wood that has been cut and prepared for building or making things"}, {"option5" : "a large tree with very hard wood that grows acorns, the wood from this tree"}, {"option6" : "material made by weaving or knitting threads of wool, cotton or silk, a piece of this for wiping"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "item"}, {"option2" : "conflict"}, {"option3" : "perceive"}, {"option4" : "admit"}, {"option5" : "concur"}, {"option6" : "nod"}],
 	 "options_right" : [{"option1" : "a serious argument, fight or war, clash or be very different from each other"}, {"option2" : "notice something by seeing, hearing or feeling it, understand something in a particular way"}, {"option3" : "accept that something is true, often unwillingly, confess to doing something wrong, let someone in"}, {"option4" : "have the same opinion as someone else, happen at the same time"}, {"option5" : "move your head down and up to say yes or to greet someone, fall asleep for a short time"}, {"option6" : "a single thing, especially one in a list or collection, a piece of news"}],
