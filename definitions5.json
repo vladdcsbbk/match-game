@@ -45,7 +45,7 @@
 	{"options_left" : [{"option1" : "sow"}, {"option2" : "boar"}, {"option3" : "pig"}, {"option4" : "colt"}, {"option5" : "gelding"}, {"option6" : "mare"}],
 	 "options_right" : [{"option1" : "an adult male of the farm animal kept for pork and bacon, a wild hairy animal of this kind with tusks"}, {"option2" : "a farm animal with a flat snout and a curly tail, kept for pork and bacon, a greedy or messy person"}, {"option3" : "a young male horse, usually under four years old"}, {"option4" : "a male horse that has been neutered, so that it cannot father young"}, {"option5" : "an adult female horse or donkey"}, {"option6" : "an adult female of the farm animal kept for pork and bacon, plant seeds in the ground"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "cloth"}, {"option2" : "chalk"}, {"option3" : "spool"}, {"option4" : "nail"}, {"option5" : "timber"}, {"option6" : "oak"}],
 	 "options_right" : [{"option1" : "a soft white rock, a stick of this used for writing on a blackboard or marking fabric"}, {"option2" : "a small cylinder that thread, tape or film is wound around"}, {"option3" : "a thin pointed piece of metal hammered in to join things, the hard covering at the tip of a finger or toe"}, {"option4" : "wood that has been cut and prepared for building or making things"}, {"option5" : "a large tree with very hard wood that grows acorns, the wood from this tree"}, {"option6" : "material made by weaving or knitting threads of wool, cotton or silk, a piece of this for wiping"}],
