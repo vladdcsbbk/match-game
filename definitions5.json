@@ -40,7 +40,7 @@
 	{"options_left" : [{"option1" : "friendly"}, {"option2" : "spiteful"}, {"option3" : "gracious"}, {"option4" : "remote"}, {"option5" : "cold"}, {"option6" : "disagreeable"}],
 	 "options_right" : [{"option1" : "wanting to hurt or upset someone on purpose, mean and nasty"}, {"option2" : "polite, kind and generous to others, elegant and comfortable, used about a home or way of life"}, {"option3" : "far away from towns and other people, a device for working a television from a distance"}, {"option4" : "having a low temperature, unkind and unwelcoming, a common illness that causes a runny or blocked nose and a sore throat"}, {"option5" : "unpleasant, bad-tempered and hard to get on with"}, {"option6" : "kind, pleasant and easy to talk to, played just for fun, used about a match"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "sow"}, {"option2" : "boar"}, {"option3" : "pig"}, {"option4" : "colt"}, {"option5" : "gelding"}, {"option6" : "mare"}],
 	 "options_right" : [{"option1" : "an adult male of the farm animal kept for pork and bacon, a wild hairy animal of this kind with tusks"}, {"option2" : "a farm animal with a flat snout and a curly tail, kept for pork and bacon, a greedy or messy person"}, {"option3" : "a young male horse, usually under four years old"}, {"option4" : "a male horse that has been neutered, so that it cannot father young"}, {"option5" : "an adult female horse or donkey"}, {"option6" : "an adult female of the farm animal kept for pork and bacon, plant seeds in the ground"}],
