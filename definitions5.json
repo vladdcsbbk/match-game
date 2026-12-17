@@ -10,7 +10,7 @@
 	{"options_left" : [{"option1" : "trailer"}, {"option2" : "plough"}, {"option3" : "farmer"}, {"option4" : "fish"}, {"option5" : "soldier"}, {"option6" : "cannon"}],
 	 "options_right" : [{"option1" : "a heavy tool with blades, pulled across a field to turn over the soil before planting"}, {"option2" : "a person who grows crops or keeps animals for a living"}, {"option3" : "an animal with fins and gills that lives in water, try to catch these animals with a rod or net"}, {"option4" : "a member of an army who is trained to fight for their country"}, {"option5" : "a large heavy gun, often on wheels, that fires metal balls or shells"}, {"option6" : "a cart pulled behind a car or lorry, short clips shown to advertise a new film"}],
 	 "correct_match" : [{"option1" : "option6"}, {"option2" : "option1"}, {"option3" : "option2"}, {"option4" : "option3"}, {"option5" : "option4"}, {"option6" : "option5"}],
-	 "done" : false
+	 "done" : true
 	},
 	{"options_left" : [{"option1" : "wheat"}, {"option2" : "roll"}, {"option3" : "knead"}, {"option4" : "churn"}, {"option5" : "dish"}, {"option6" : "cheese"}],
 	 "options_right" : [{"option1" : "turn over and over or revolve while moving along, a small round bun of bread, an official list of names, a long deep rumbling sound"}, {"option2" : "press, fold and squeeze dough with your hands to make it smooth and stretchy"}, {"option3" : "shake or stir cream hard until it turns into butter, a container for doing this, swirl violently"}, {"option4" : "a shallow bowl or plate for cooking or serving food, food cooked in a particular way"}, {"option5" : "a solid food made from milk that has been thickened, pressed and left to ripen"}, {"option6" : "a tall cereal crop whose grains are ground to make flour"}],
